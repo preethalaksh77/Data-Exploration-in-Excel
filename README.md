@@ -43,6 +43,20 @@ Data Cleaning and Transformation  ASSIGNMENT - 2
 **COMPLETED DATASET**
 
 
+<img width="1109" height="886" alt="image" src="https://github.com/user-attachments/assets/aaf0a381-e00d-456b-aaed-df40d63c4cc4" />
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
